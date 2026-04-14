@@ -2,9 +2,23 @@
 
 # browser-agent-recipes
 
-Practical browser-native recipes for agentic workflows.
+Practical browser-native agent workflows that are easy to demo, easy to adapt, and credible enough to adopt.
 
-This repository is a content-first catalog of repeatable browser-agent tasks. Each recipe is meant to be easy to demo, easy to adapt, and explicit about inputs, outputs, risks, and business value.
+This repository is a content-first catalog of repeatable browser-agent tasks. Each recipe is explicit about inputs, outputs, risks, operator handoff, and business value so teams can evaluate real use, not just watch a flashy demo.
+
+## Quick Proof
+
+- Includes concrete recipes for release notes, docs audits, pricing watch, signup checks, support reproduction, invoice collection, marketplace sync, and customer proof harvest.
+- Every recipe follows the same operating model: goal, inputs, outputs, workflow, demo, risks, and value.
+- Comes with a categorized [Recipe Index](./recipes/README.md) so readers can jump to the right use case quickly.
+
+## Start Here
+
+- Need the fastest overview? Open the [Recipe Index](./recipes/README.md).
+- Want a safe first example? Start with [Documentation Audit](./recipes/docs-audit.md).
+- Want an obviously operational use case? Try [Vendor Invoice Collection](./recipes/vendor-invoice-collection.md) or [Signup Flow Smoke Test](./recipes/signup-smoke-test.md).
+
+If this kind of browser-agent playbook is useful to your team, star the repo and adapt the closest recipe before inventing a workflow from scratch.
 
 ## What makes a good recipe
 

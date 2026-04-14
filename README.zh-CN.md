@@ -2,9 +2,23 @@
 
 # browser-agent-recipes
 
-一个面向 agent 工作流的浏览器原生 recipe 目录。
+这里收的是浏览器原生 agent 工作流：既容易演示，也容易迁移，而且要有机会被团队真正采用。
 
-这个仓库以内容为主，目标是沉淀可重复、可演示、可迁移的 browser-agent 任务模板。每个 recipe 都明确写出输入、输出、风险、演示方式和业务价值，而不是只停留在炫技 demo。
+这个仓库以内容为主，目标是沉淀可重复、可演示、可迁移的 browser-agent 任务模板。每个 recipe 都明确写出输入、输出、风险、人类交接点和业务价值，而不是只停留在炫技 demo。
+
+## 快速看点
+
+- 已经覆盖了发版说明、文档巡检、价格监控、注册链路检查、工单复现、发票采集、市场页同步、客户证据收集等具体场景。
+- 每个 recipe 都按统一结构编排：目标、输入、输出、流程、演示方式、风险和价值。
+- 提供按分类浏览的 [Recipe Index](./recipes/README.md)，方便你快速跳到最接近的用例。
+
+## 从这里开始
+
+- 想最快看全貌：先打开 [Recipe Index](./recipes/README.md)。
+- 想找一个风险较低、容易上手的例子：从 [Documentation Audit](./recipes/docs-audit.md) 开始。
+- 想看更偏运营落地的场景：试试 [Vendor Invoice Collection](./recipes/vendor-invoice-collection.md) 或 [Signup Flow Smoke Test](./recipes/signup-smoke-test.md)。
+
+如果这种浏览器原生 agent playbook 对你的团队有用，欢迎 Star 后直接从最接近的 recipe 开始改，不必从零发明流程。
 
 ## 什么样的 recipe 值得保留
 
