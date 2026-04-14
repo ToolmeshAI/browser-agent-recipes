@@ -1,0 +1,47 @@
+name: Repository improvement
+description: Suggest repo-level improvements such as navigation, metadata, contributor workflow, or release hygiene.
+title: "[Repo]: "
+labels:
+  - housekeeping
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Area to improve
+      placeholder: "Example: recipe navigation, releases, contributor onboarding"
+    validations:
+      required: true
+  - type: dropdown
+    id: improvement_type
+    attributes:
+      label: Improvement type
+      options:
+        - Navigation or information architecture
+        - GitHub metadata and community health
+        - Contributor workflow
+        - Release process
+        - Link or docs maintenance
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Current gap
+      placeholder: New contributors cannot tell where to start because the recipe list is alphabetical but not grouped by use case.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      placeholder: Add a categorized index under recipes/ and link it from both README files.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Affected files or workflows
+      placeholder: README.md, README.zh-CN.md, recipes/README.md
+    validations:
+      required: true

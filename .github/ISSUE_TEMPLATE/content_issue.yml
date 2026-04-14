@@ -1,0 +1,59 @@
+name: Content issue
+description: Report factual errors, unclear guidance, stale links, or missing guardrails.
+title: "[Content]: "
+labels:
+  - content
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for corrections to repository content. Do not use public issues for unpatched security problems.
+  - type: input
+    id: affected_path
+    attributes:
+      label: Affected file or page
+      placeholder: "Example: recipes/pricing-watch.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue type
+      options:
+        - Factual error
+        - Missing guardrail
+        - Unclear workflow
+        - Broken or stale link
+        - Translation mismatch
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current_problem
+    attributes:
+      label: What is wrong now
+      placeholder: The workflow says to compare pricing, but it does not tell the operator to capture locale or billing toggle state.
+    validations:
+      required: true
+  - type: textarea
+    id: expected_change
+    attributes:
+      label: Suggested correction
+      placeholder: Add a guardrail that every run logs locale, currency, and annual or monthly toggle state before comparing screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or references
+      description: Link supporting sources, screenshots, or related files when helpful.
+      placeholder: Optional but useful for factual fixes or broken links.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that this is not a private security disclosure.
+          required: true
+        - label: I identified the specific file, page, or section that needs correction.
+          required: true

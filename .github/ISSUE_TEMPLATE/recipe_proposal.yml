@@ -1,0 +1,81 @@
+name: Recipe proposal
+description: Suggest a new browser-native recipe or a major expansion to an existing one.
+title: "[Recipe]: "
+labels:
+  - recipe
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for new recipes or major recipe expansions. Do not use it for security issues or private data.
+  - type: input
+    id: recipe_title
+    attributes:
+      label: Proposed recipe title
+      placeholder: "Example: Contract Renewal Watch"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Primary category
+      options:
+        - Engineering and release
+        - Product and QA
+        - Growth and market intelligence
+        - Operations and finance
+        - Support and customer workflows
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Operator problem
+      description: What repetitive browser task should this recipe solve?
+      placeholder: Teams keep checking renewal dates across vendor portals and missing exceptions.
+    validations:
+      required: true
+  - type: textarea
+    id: browser_native
+    attributes:
+      label: Why this needs the browser
+      description: Explain why hidden APIs or a pure backend job are not enough.
+      placeholder: The data lives behind vendor dashboards with inconsistent navigation, downloads, and MFA steps.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs_outputs
+    attributes:
+      label: Expected inputs and deliverable
+      description: List the minimum inputs and the concrete output a successful run should produce.
+      placeholder: "Inputs: portal URLs, date range, approval rules. Output: renewal summary with citations and exceptions."
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Practical workflow outline
+      description: Keep it to the key browser steps and human checkpoints.
+      placeholder: 1. Visit approved portals. 2. Filter renewals in scope. 3. Capture evidence. 4. Flag exceptions. 5. Return a review-ready report.
+    validations:
+      required: true
+  - type: textarea
+    id: guardrails
+    attributes:
+      label: Risks and guardrails
+      description: Include at least one operational risk and one trust or compliance risk.
+      placeholder: Portal edits are out of scope; customer account details must stay redacted in evidence.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: This proposal is browser-native rather than primarily API-driven.
+          required: true
+        - label: The output is a real operator deliverable, not just "the agent looked around."
+          required: true
+        - label: I did not include credentials, tokens, or customer-sensitive data.
+          required: true
